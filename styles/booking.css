@@ -1,0 +1,82 @@
+main {
+    display: flex;
+    justify-content: center; /* Horizontally centers the content */
+    align-items: center; /* Vertically centers the content */
+    min-height: 100vh; /* Takes full height of the viewport */
+}
+
+.booking-interface {
+    max-width: 800px;
+    width: 100%; /* Ensure it doesn't exceed parent width */
+    margin: 20px auto; /* Centers it horizontally */
+    padding: 20px;
+    border: 1px solid #ddd;
+    background-color: #FFFFCC;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.booking-interface h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+form label {
+    grid-column: span 2;
+    font-weight: bold;
+}
+
+form input,
+form select {
+    grid-column: span 2;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.payment-section input {
+    grid-column: span 1;
+}
+
+.checkbox-group {
+    grid-column: span 2;
+    display: flex;
+    align-items: center;
+}
+
+.payment-method {
+    grid-column: span 2;
+    display: flex;
+    justify-content: space-between;
+}
+
+.payment-method label {
+    margin-right: 10px;
+}
+
+button {
+    grid-column: span 2;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.additional-links {
+    grid-column: span 2;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.additional-links a {
+    color: #333;
+    text-decoration: none;
+}

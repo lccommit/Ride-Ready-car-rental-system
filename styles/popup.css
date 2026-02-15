@@ -1,0 +1,66 @@
+/* Add hover effect to the article */
+.post {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* On hover, pop up and change the background color */
+.post:hover {
+    background-color:black; /* Change to your preferred hover color */
+    transform: scale(1.05);    /* Slightly enlarge the article */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add a shadow for a pop-up effect */
+}
+
+/* For smooth text color transitions on hover */
+.post .post-title,
+.post .post-content,
+.post .post-date {
+    transition: color 0.3s ease;
+}
+
+/* Change the text color when hovering over the article */
+.post:hover .post-title,
+.post:hover .post-content,
+.post:hover .post-date {
+    color: #ffffff; /* Change to your desired color */
+}
+
+/* Style the "Read More" link to change color on hover */
+.read-more:hover {
+    color: #FF5733;  /* Change to your desired hover color */
+    text-decoration: underline;
+}
+
+
+
+.car {
+    background-color: #FFFFCC;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* On hover, pop up and change the background color */
+.car:hover {
+    background-color: #FFCC33; /* Change to your preferred hover color */
+    transform: scale(1.05);    /* Slightly enlarge the article */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add a shadow for a pop-up effect */
+}
+
+/* For smooth text color transitions on hover */
+.car .image-placeholder {
+    transition: color 0.3s ease;
+}
+
+/* Change the text color when hovering over the article */
+.car:hover .image-placeholder{
+    color: #ffffff; /* Change to your desired color */
+}

@@ -1,0 +1,65 @@
+main {
+    display: flex;
+    margin: 20px;
+}
+
+.about-us {
+    flex: 3;
+}
+
+.company-info {
+    text-align: center;
+}
+
+.company-img {
+    width: 150px;
+    height: 150px;
+    background-color: lightgray;
+}
+
+.vision-mission {
+    margin: 20px 0;
+}
+
+.values ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+}
+
+.values ul li {
+    text-align: center;
+}
+
+.values ul li img {
+    width: 50px;
+    height: 50px;
+}
+
+aside {
+    flex: 1;
+    margin-left: 20px;
+}
+
+aside h3 {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+}
+
+aside ul {
+    list-style-type: none;
+    padding: 10px;
+}
+
+aside ul li {
+    padding: 5px 0;
+}
+
+.contact {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}

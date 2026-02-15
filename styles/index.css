@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #FFFF66;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFCC33;
+    padding: 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+}
+
+nav ul li a:hover {
+    text-decoration: none;
+    background-color: #333;
+    color: #ffffff;
+}
+
+.login-section {
+    font-size: 1rem;
+}
+
+.welcome-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.welcome-section h1 {
+    font-size: 2.5rem;
+}
+
+.image-placeholder {
+    width: 80%;
+    height: 200px;
+    background-color: #696969;
+    margin: 20px auto;
+}
+
+.welcome-section button {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.featured-cars {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.featured-cars h2 {
+    font-size: 2rem;
+}
+
+.cars-grid {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.car {
+    width: 30%;
+}
+
+.car h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    text-align: center;
+    margin: 20px 0;
+    color: #000000;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.social-media {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.social-media a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #000000;
+}
+
+.app-links {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.app-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #000000;
+}
+
+footer {
+    background-color: #FF9900;
+    color: black;
+    padding: 20px 0;
+}
+
+footer p {
+    text-align: center;
+}
+
+.btn {
+     
+    display: inline-block;
+    border-radius: 4px;
+    background-color: #333;
+    border: none;
+    color: #ffffff;
+    text-align:center;
+    font-size: 15px;
+    padding: 7px;
+    width: 120px;
+    transition: all 0.5s;
+    cursor: pointer;
+    margin: 5px ;
+    
+}
+
+.btn:hover {
+background-color: #FF9900; /* Green */
+color: black;
+}

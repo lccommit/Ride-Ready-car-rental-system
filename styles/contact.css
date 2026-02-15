@@ -1,0 +1,135 @@
+/* Styling the table layout for contact and map section */
+.contact-section-table {
+    width: 100%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    max-width: 1200px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    vertical-align: top;
+    padding: 20px;
+}
+
+/* Contact Section in the left column */
+.contact-section {
+    width: 50%;
+    text-align: left;
+}
+
+.contact-section h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin: 10px 0;
+}
+
+.contact-info img {
+    width: 20px;
+    margin-right: 10px;
+}
+
+/* Map Section in the right column */
+.map-section {
+    width: 50%;
+    text-align: right;
+}
+
+.map-section img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+
+/* Styling the table layout for chat section and image */
+.chat-section-table {
+    width: 100%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    max-width: 1200px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    vertical-align: top;
+    padding: 20px;
+}
+
+/* Chat Section in the left column */
+.chat-section {
+    width: 50%;
+    text-align: left;
+}
+
+.chat-section h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+#chat-form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#chat-form input, #chat-form textarea {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.rating {
+    display: flex;
+    margin: 10px 0;
+}
+
+.star {
+    font-size: 24px;
+    color: gray;
+    cursor: pointer;
+}
+
+/* Image Section in the right column */
+.image-section {
+    width: 50%;
+    text-align: right;
+}
+
+.image-section img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.btn2 {
+     
+    display: inline-block;
+    border-radius: 4px;
+    background-color: #0044ff;
+    border: none;
+    color: #ffffff;
+    text-align:center;
+    font-size: 15px;
+    padding: 7px;
+    width: 120px;
+    transition: all 0.5s;
+    cursor: pointer;
+    margin: 5px ;
+    
+}

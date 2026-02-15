@@ -1,0 +1,52 @@
+ 
+
+body {
+    
+     background-color: white;
+     
+  }
+
+
+ 
+h1{
+    font-family: Cambria;
+    text-align: center;
+     
+     
+}
+h4{
+    margin-top: 0%;
+    text-align: center;
+     
+    margin-top: 0px;
+}
+ 
+.btn {
+     
+        display: inline-block;
+        border-radius: 4px;
+        background-color: #ffffff;
+        border: none;
+        color: #2B65EC;
+        text-align:center;
+        font-size: 15px;
+        padding: 7px;
+        width: 120px;
+        transition: all 0.5s;
+        cursor: pointer;
+        margin: 5px ;
+        
+}
+  
+.btn:hover {
+    background-color: #4287d2; /* Green */
+    color: white;
+}
+.content {
+    max-width: 500px;
+    margin: auto;
+  }
+.cars{
+    align-content:flex-start;
+}
+

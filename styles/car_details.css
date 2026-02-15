@@ -1,0 +1,55 @@
+
+
+/* Car Details Section */
+.car-details {
+    background-color: rgb(250, 250, 250);
+    padding: 0px;
+    margin: 30px auto;
+    max-width: 1900px;
+}
+
+.car-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* Vehicle Categories */
+.vehicle-categories {
+    padding: 20px;
+    margin: 30px auto;
+    max-width: 1900px;
+    background-color: rgb(0, 0, 0);
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.category {
+    background-color: #f5f5f5;
+    padding: 40px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.category img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.category h3 {
+    color: #007BFF;
+    margin: 10px 0;
+}
+
+.category p {
+    color: #000000;
+}
+
+
